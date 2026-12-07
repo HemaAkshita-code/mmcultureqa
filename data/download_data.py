@@ -40,7 +40,7 @@ from pathlib import Path
 
 REPO = "QCRI/MMCQA-SemEval27"
 REGION = "india"
-TRACKS = ["as", "gu", "hi", "mr", "te"]      # more regions and languages are coming
+TRACKS = ["gu", "hi", "te"]      # more regions and languages are coming
 SPLITS = ["train", "dev", "devtest"]
 
 
