@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+prediction.jsonl
+prediction.zip
+scores.json
+dataset/
+models/
+checkpoints/
+.cache/
+.venv/
+.env
